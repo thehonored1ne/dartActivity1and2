@@ -1,5 +1,5 @@
 void main() {
-  String greet = "Welcome";
+  String greetings = "Welcome";
   dynamic user = "Alice";
   user = 25;
   print ("$greetings, " + "$user!");
